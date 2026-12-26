@@ -1,0 +1,20 @@
+{
+  "name": "workflow-builder",
+  "private": true,
+  "packageManager": "pnpm@12.30.1",
+  "scripts": {
+    "dev": "turbo dev --filter=@wb/web --filter=@wb/api",
+    "dev:web": "pnpm --filter @wb/web dev",
+    "dev:api": "pnpm --filter @wb/api dev",
+    "build": "turbo build --filter=@wb/web",
+    "typecheck": "turbo typecheck",
+    "web": "pnpm --filter @wb/web",
+    "api": "pnpm --filter @wb/api",
+    "db:generate": "pnpm --filter @wb/db db:generate",
+    "db:migrate": "pnpm --filter @wb/db db:migrate"
+  },
+  "devDependencies": {
+    "turbo": "^2.11.17",
+    "typescript": "~5.9.3"
+  }
+}

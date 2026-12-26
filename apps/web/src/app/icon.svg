@@ -1,0 +1,15 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="wb-logo-bg" x1="2" y1="1" x2="30" y2="31" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5B8CFF" />
+      <stop offset="1" stop-color="#2A54D6" />
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="30" height="30" rx="9" fill="url(#wb-logo-bg)" />
+  <rect x="1" y="1" width="30" height="30" rx="9" stroke="rgba(255,255,255,0.22)" stroke-width="1" />
+  <path d="M16 9.5V13.2M16 13.2L10 17.4V19.6M16 13.2L22 17.4V19.6M16 13.2V19.6" stroke="rgba(255,255,255,0.85)" stroke-width="1.7" stroke-linecap="round" />
+  <circle cx="16" cy="9.2" r="2.6" fill="#FFFFFF" />
+  <circle cx="10" cy="17.6" r="2.2" fill="#DCE7FF" />
+  <circle cx="22" cy="17.6" r="2.2" fill="#DCE7FF" />
+  <circle cx="16" cy="22.8" r="2.6" fill="#FFFFFF" />
+</svg>
